@@ -45,86 +45,22 @@
 
 ---
 
-## 🚀 Featured Projects
+## 📌 Pinned Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/JobSync">🎯 JobSync</a></h3>
-      <p>AI-powered job matching platform using NLP to analyze resumes and job descriptions for intelligent personalized recommendations.</p>
-      <p><b>Tech:</b> <code>AI</code> <code>NLP</code> <code>Python</code> <code>React</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/Health_Zen">🌿 HealthZen</a></h3>
-      <p>AI-based wellness assistant providing personalized health and lifestyle suggestions by analyzing user diet, fitness, and daily habits.</p>
-      <p><b>Tech:</b> <code>Generative AI</code> <code>Python</code> <code>Health Tech</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/akashsrathaur/HTP">🛡️ HTP – Virtual Identity System</a></h3>
-      <p>Privacy-focused virtual identity system using temporary credentials and secure authentication to protect user data.</p>
-      <p><b>Tech:</b> <code>Cybersecurity</code> <code>Cryptography</code> <code>Python</code></p>
+      <p>Privacy-focused virtual identity system using temporary credentials and secure authentication to safeguard user data and eliminate identity spoofing.</p>
+      <p><b>Tech:</b> <code>Cybersecurity</code> <code>Cryptography</code> <code>Python</code> <code>Authentication</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/Pastrix">📋 Pastrix</a></h3>
-      <p>Python-based paste-bypass and clipboard automation utility for streamlined text processing and developer productivity.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Automation</code> <code>CLI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/malware_scanning_pipeline">🔬 Malware Scanning Pipeline</a></h3>
-      <p>Automated malware detection and scanning pipeline for analyzing suspicious files and identifying security threats.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Security</code> <code>Automation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/YouTube_Summarizer">🎬 YouTube Summarizer</a></h3>
-      <p>AI-powered tool that automatically generates concise summaries from YouTube videos using natural language processing.</p>
-      <p><b>Tech:</b> <code>AI</code> <code>NLP</code> <code>Python</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/ClickShield">🖱️ ClickShield</a></h3>
-      <p>Browser security tool designed to detect and protect against clickjacking attacks and malicious UI redressing.</p>
-      <p><b>Tech:</b> <code>Security</code> <code>JavaScript</code> <code>Web</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/GitShield">🔐 GitShield</a></h3>
-      <p>Security-focused Git workflow protection tool for safeguarding repositories against credential leaks and unauthorized access.</p>
-      <p><b>Tech:</b> <code>Security</code> <code>Git</code> <code>Python</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/Code-Wizard">🧙 Code-Wizard</a></h3>
-      <p>Intelligent code generation and assistance tool leveraging AI to accelerate development workflows.</p>
-      <p><b>Tech:</b> <code>AI</code> <code>Python</code> <code>Code Generation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/IKIGAI_COMPASS">🧭 IKIGAI Compass</a></h3>
-      <p>Self-discovery and career guidance platform based on the Japanese Ikigai framework for finding purpose and direction.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Web</code> <code>AI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/Route53">🌐 Route53</a></h3>
-      <p>DNS management and network routing utility for streamlined domain configuration and cloud infrastructure.</p>
-      <p><b>Tech:</b> <code>Cloud</code> <code>Networking</code> <code>Python</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/akashsrathaur/Krishna">🙏 Krishna</a></h3>
-      <p>A spiritual and educational project exploring wisdom, philosophy, and cultural heritage through technology.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Web</code></p>
+      <h3><a href="https://github.com/akashsrathaur/Pramaan-AI">🤖 Pramaan AI</a></h3>
+      <p>Intelligent verification and authenticity engine leveraging computer vision and NLP to validate multi-modal data and prevent digital tampering.</p>
+      <p><b>Tech:</b> <code>Generative AI</code> <code>Computer Vision</code> <code>NLP</code> <code>Python</code></p>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=akashsrathaur&theme=aurora" width="100%" alt="Animated pinned projects section" />
-</p>
 
 ---
 
@@ -181,52 +117,29 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="60%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=akashsrathaur&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="Akash's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="48%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=akashsrathaur&theme=aurora" width="100%" alt="Animated GitHub stats for Akash Singh Rathaur" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsrathaur&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/stats?username=akashsrathaur&theme=aurora" width="48%" alt="Animated GitHub stats" />
 </p>
 
 ---
 
-## 🕹️ Contribution Arcade
+## 🕹️ Contribution Jet Arcade
 
 <p align="center">
-  <b>Space Shooter</b> — Powered by GitHub Actions & updated daily from my real contribution graph.
+  <b>Jet Visualization</b> — Generated directly from my live GitHub contribution activity.
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akashsrathaur/akashsrathaur/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=akashsrathaur&theme=aurora&style=jet" width="100%" alt="Contribution Jet game" />
 </p>
-
-<details>
-  <summary><b>🎮 More Contribution Games (Jet, Snake, Eraser, Chess)</b></summary>
-  <br />
-
-  <h4>Jet</h4>
-  <p align="center">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=akashsrathaur&theme=aurora&style=jet" width="100%" alt="Contribution Jet game" />
-  </p>
-
-  <h4>Snake</h4>
-  <p align="center">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=akashsrathaur&theme=aurora&style=snake" width="100%" alt="Contribution Snake game" />
-  </p>
-
-  <h4>Eraser</h4>
-  <p align="center">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=akashsrathaur&theme=aurora&style=erased" width="100%" alt="Contribution Eraser visual" />
-  </p>
-
-  <h4>Chess Replay</h4>
-  <p align="center">
-    <img src="https://www.gitskins.com/api/section/chess?username=akashsrathaur&theme=aurora" width="100%" alt="Animated chess replay" />
-  </p>
-</details>
 
 ---
 
@@ -247,5 +160,5 @@
 </p>
 
 <p align="center">
-  <sub>Built with passion, curiosity, and code · © 2025 Akash Singh Rathaur</sub>
+  <sub>Built with passion, curiosity, and code · © Akash Singh Rathaur</sub>
 </p>
