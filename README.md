@@ -45,107 +45,79 @@
 
 ---
 
-## 🛰️ Visual System
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/portrait?username=akashsrathaur&theme=aurora" width="100%" alt="Animated ASCII portrait for Akash Singh Rathaur" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=akashsrathaur&theme=aurora&items=Cybersecurity::Identity%20Protection%20%26%20Cloud%20Defense|AI%20Engineering::NLP%20Matching%20%26%20Desktop%20Agents|Full-Stack::React%20%26%20Next.js%20Architecture|Leadership::SIH%202025%20Campus%20Winner" width="100%" alt="Animated profile highlights" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/system-scan?username=akashsrathaur&theme=aurora" width="100%" alt="Animated ASCII profile scan" />
-</p>
-
----
-
 ## 🚀 Featured Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 JobSync</h3>
+      <h3><a href="https://github.com/akashsrathaur/JobSync">🎯 JobSync</a></h3>
       <p>AI-powered job matching platform using NLP to analyze resumes and job descriptions for intelligent personalized recommendations.</p>
       <p><b>Tech:</b> <code>AI</code> <code>NLP</code> <code>Python</code> <code>React</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌿 HealthZen</h3>
+      <h3><a href="https://github.com/akashsrathaur/Health_Zen">🌿 HealthZen</a></h3>
       <p>AI-based wellness assistant providing personalized health and lifestyle suggestions by analyzing user diet, fitness, and daily habits.</p>
       <p><b>Tech:</b> <code>Generative AI</code> <code>Python</code> <code>Health Tech</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 ComrAde</h3>
-      <p>AI-powered desktop assistant and offline productivity agent for local task automation and system-level workflows.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>AI Agents</code> <code>Automation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ HTP – Virtual Identity System</h3>
+      <h3><a href="https://github.com/akashsrathaur/HTP">🛡️ HTP – Virtual Identity System</a></h3>
       <p>Privacy-focused virtual identity system using temporary credentials and secure authentication to protect user data.</p>
       <p><b>Tech:</b> <code>Cybersecurity</code> <code>Cryptography</code> <code>Python</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3>🔐 Locksmith</h3>
-      <p>Security tool for credential management and secure access control with hardened authentication workflows.</p>
-      <p><b>Tech:</b> <code>Security</code> <code>Python</code> <code>Encryption</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🍲 ShareBite</h3>
-      <p>Surplus food redistribution platform connecting donors with local shelters and communities to turn surplus into shared meals.</p>
-      <p><b>Tech:</b> <code>Next.js</code> <code>Node.js</code> <code>Full-Stack</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 Pastrix</h3>
+      <h3><a href="https://github.com/akashsrathaur/Pastrix">📋 Pastrix</a></h3>
       <p>Python-based paste-bypass and clipboard automation utility for streamlined text processing and developer productivity.</p>
       <p><b>Tech:</b> <code>Python</code> <code>Automation</code> <code>CLI</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>📲 QR Attendance System</h3>
-      <p>Anti-proxy attendance system with continuously refreshing QR codes preventing screenshot-based attendance fraud.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>OpenCV</code> <code>Security</code></p>
+      <h3><a href="https://github.com/akashsrathaur/malware_scanning_pipeline">🔬 Malware Scanning Pipeline</a></h3>
+      <p>Automated malware detection and scanning pipeline for analyzing suspicious files and identifying security threats.</p>
+      <p><b>Tech:</b> <code>Python</code> <code>Security</code> <code>Automation</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/akashsrathaur/YouTube_Summarizer">🎬 YouTube Summarizer</a></h3>
+      <p>AI-powered tool that automatically generates concise summaries from YouTube videos using natural language processing.</p>
+      <p><b>Tech:</b> <code>AI</code> <code>NLP</code> <code>Python</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 Git-LearnBoard</h3>
-      <p>Interactive learning dashboard for Git and version control concepts, built to help developers master Git workflows visually.</p>
-      <p><b>Tech:</b> <code>JavaScript</code> <code>Web</code> <code>Education</code></p>
+      <h3><a href="https://github.com/akashsrathaur/ClickShield">🖱️ ClickShield</a></h3>
+      <p>Browser security tool designed to detect and protect against clickjacking attacks and malicious UI redressing.</p>
+      <p><b>Tech:</b> <code>Security</code> <code>JavaScript</code> <code>Web</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 The Trust Connection</h3>
-      <p>Platform exploring trust-based networking and verified connections for professional and community engagement.</p>
-      <p><b>Tech:</b> <code>Full-Stack</code> <code>Node.js</code> <code>Authentication</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧭 RISK Compass</h3>
-      <p>Risk assessment and analysis tool for evaluating cybersecurity threats and organizational vulnerability scoring.</p>
-      <p><b>Tech:</b> <code>Security</code> <code>Python</code> <code>Risk Analysis</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 HK Simulator</h3>
-      <p>Simulation environment for system-level scenarios, exploring real-time process modeling and interactive visualizations.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Simulation</code> <code>Visualization</code></p>
+      <h3><a href="https://github.com/akashsrathaur/GitShield">🔐 GitShield</a></h3>
+      <p>Security-focused Git workflow protection tool for safeguarding repositories against credential leaks and unauthorized access.</p>
+      <p><b>Tech:</b> <code>Security</code> <code>Git</code> <code>Python</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📝 Vmansha</h3>
-      <p>Productivity and content management utility designed for streamlined note-taking and organized knowledge workflows.</p>
-      <p><b>Tech:</b> <code>Python</code> <code>Productivity</code> <code>CLI</code></p>
+      <h3><a href="https://github.com/akashsrathaur/Code-Wizard">🧙 Code-Wizard</a></h3>
+      <p>Intelligent code generation and assistance tool leveraging AI to accelerate development workflows.</p>
+      <p><b>Tech:</b> <code>AI</code> <code>Python</code> <code>Code Generation</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Formello</h3>
-      <p>Dynamic form generation and data collection platform with customizable templates and validation logic.</p>
-      <p><b>Tech:</b> <code>JavaScript</code> <code>Web</code> <code>Forms</code></p>
+      <h3><a href="https://github.com/akashsrathaur/IKIGAI_COMPASS">🧭 IKIGAI Compass</a></h3>
+      <p>Self-discovery and career guidance platform based on the Japanese Ikigai framework for finding purpose and direction.</p>
+      <p><b>Tech:</b> <code>Python</code> <code>Web</code> <code>AI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/akashsrathaur/Route53">🌐 Route53</a></h3>
+      <p>DNS management and network routing utility for streamlined domain configuration and cloud infrastructure.</p>
+      <p><b>Tech:</b> <code>Cloud</code> <code>Networking</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/akashsrathaur/Krishna">🙏 Krishna</a></h3>
+      <p>A spiritual and educational project exploring wisdom, philosophy, and cultural heritage through technology.</p>
+      <p><b>Tech:</b> <code>Python</code> <code>Web</code></p>
     </td>
   </tr>
 </table>
@@ -212,21 +184,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=akashsrathaur&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" width="49%" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="49%" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=akashsrathaur&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="40%" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="60%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=akashsrathaur&theme=aurora" width="100%" alt="Animated GitHub stats for Akash Singh Rathaur" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akashsrathaur&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B6B&area=true&area_color=58A6FF" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
