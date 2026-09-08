@@ -120,13 +120,11 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akashsrathaur&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="Akash's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="48%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=akashsrathaur&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="60%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsrathaur&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-  <img src="https://www.gitskins.com/api/section/stats?username=akashsrathaur&theme=aurora" width="48%" alt="Animated GitHub stats" />
+  <img src="https://www.gitskins.com/api/section/stats?username=akashsrathaur&theme=aurora" width="100%" alt="Animated GitHub stats" />
 </p>
 
 ---
